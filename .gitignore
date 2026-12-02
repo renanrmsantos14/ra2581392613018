@@ -8,3 +8,9 @@ dist/
 /tests/
 package.json
 pnpm-lock.yaml
+
+# Claude Code: versiona só hooks, skills e settings
+.claude/*
+!.claude/skills/
+!.claude/hooks/
+!.claude/settings.json
